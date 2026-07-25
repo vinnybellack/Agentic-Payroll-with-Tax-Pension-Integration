@@ -1,6 +1,8 @@
 
 # Agentic Payroll Orchestration Platform-with-Tax-Pension-Integration
 
+> **Note:** The production implementation of the Mercy AI Workforce Operator is maintained in a private repository. Demonstrations and implementation details are available upon request.
+
 An AI-native workforce, timesheets, tax, pension, and payroll operations system that automates gross-to-net processing using live government tax instructions, pension eligibility workflows, and downstream payroll portal submissions. The platform combines agentic AI, rules engines, human approval checkpoints, and API-driven compliance flows to calculate payroll, validate deductions, orchestrate pension enrolment, and submit statutory payroll and contribution data with full auditability. 
 
 ## Overview
